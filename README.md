@@ -2,10 +2,16 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+npx create-expo-app@latest ile kurdum sonra 
+cd Patistore
+sonra 
+npm install
+npm run android
+
 ## Get started
 
 1. Install dependencies
-
+   npx create-expo-app@latest 
    ```bash
    npm install
    ```
